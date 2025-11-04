@@ -1,0 +1,5 @@
+// 65 - Array Invertido: Crea un nuevo array con los elementos en orden inverso
+function invertirArray(array) {
+    return array.slice().reverse(); // Copia y revierte
+}
+console.log(invertirArray([1,2,3,4,5]));
